@@ -1,3 +1,7 @@
-A memory game project where players earn points by clicking unique cat images without repeating any selection.
+Игра на память с карточками где пользователи зарабатывают очки, кликая на уникальное изображение котиков без повторов, после каждого клика карточки перемешиваются. Игра ведёт подсчёт текущего и максимального результата и показывает диалоговое окно при победе.
+
 
 [Live preview](https://memory-game-deploy-dusky.vercel.app/)
+
+
+React, JavaScript, HTML, CSS, Fetch API, The Cat API
